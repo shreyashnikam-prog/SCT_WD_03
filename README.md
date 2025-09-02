@@ -6,7 +6,7 @@ Developed with **HTML, CSS, and JavaScript**, it features a responsive design, s
 ---
 
 ## 🚀 Demo
-👉 [Live Demo](https://your-demo-link.com)  
+👉 [Let's Play](https://shreyashnikam-prog.github.io/SCT_WD_03/)
 
 ---
 
