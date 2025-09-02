@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #1d1f20, #2b2f33);
+    color: #fff;
+}
+
+h1 {
+    margin: 20px 0;
+    font-size: 2.5rem;
+    text-shadow: 0px 0px 10px #ff4c4c;
+}
+
+.mode-selection button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background: #ff4c4c;
+    color: white;
+    border-radius: 5px;
+    transition: transform 0.2s ease, background 0.3s;
+}
+
+.mode-selection button:hover {
+    transform: scale(1.05);
+    background: #ff6b6b;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 5px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    font-size: 2.2em;
+    background: #444;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s ease;
+    box-shadow: 0px 0px 10px rgba(255,255,255,0.1);
+}
+
+.cell:hover {
+    background: #666;
+    transform: scale(1.05);
+}
+
+.winning-cell {
+    background: #4caf50 !important;
+    animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 5px #4caf50; }
+    to { box-shadow: 0 0 20px #4caf50; }
+}
+
+button#resetBtn {
+    padding: 8px 16px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s;
+}
+
+button#resetBtn:hover {
+    transform: scale(1.05);
+    background: #5fdc67;
+}
